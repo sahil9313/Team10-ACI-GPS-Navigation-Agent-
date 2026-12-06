@@ -1,0 +1,25 @@
+# PS10 sample input (ZG557 Assignment 1) - test fixture for Part 2.
+# Format is the PDF's sample-input syntax: the transition matrix and the
+# cost matrix as Python-style lists, one row per line.
+# Transition matrix: 1 = passable cell, 0 = blockade (water / flooded).
+[1, 1, 1, 1, 0, 0, 1, 1]
+[1, 0, 0, 1, 1, 1, 1, 0]
+[1, 1, 1, 1, 1, 1, 1, 1]
+[0, 0, 1, 0, 1, 1, 1, 1]
+[1, 0, 1, 1, 1, 1, 0, 0]
+[1, 1, 1, 0, 1, 1, 1, 1]
+[1, 0, 0, 1, 1, 0, 1, 1]
+[1, 1, 1, 1, 1, 0, 1, 1]
+# Cost matrix: points awarded for stepping on the cell
+# (+5 near a safe place, -5 near a water body, -3 on a flooded road).
+[5, 2, 2, 0, 0, 0, 0, 2]
+[2, 0, 0, 2, 0, 0, 2, 0]
+[0, -3, 2, 2, 5, 5, 5, 2]
+[0, 0, -3, 0, 2, 5, 0, 0]
+[-3, 0, 2, -1, 5, 0, 0, 0]
+[5, -3, -3, 0, 2, 2, 0, 0]
+[0, 0, 0, -3, 2, 0, 2, 5]
+[5, 0, 0, 5, 2, 0, 2, 5]
+# Start and goal (given in the sample output of the assignment PDF).
+start: (0, 0)
+goal: (7, 7)
