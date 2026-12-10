@@ -1,0 +1,8 @@
+Transition matrix:
+[1, 1]
+[1, 1]
+Cost matrix:
+[5, 2]
+[2, 5]
+start: (0, 0)
+goal: (1, 1)

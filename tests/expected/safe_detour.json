@@ -1,0 +1,5 @@
+{
+  "description": "The four-move safe detour costs 5, beating the two-move route costing 15.",
+  "input": "safe_detour.txt",
+  "expected": {"found": true, "path": [[0,0],[1,0],[1,1],[1,2],[0,2]], "path_cost": 5, "points": 15, "nodes_expanded": 4}
+}

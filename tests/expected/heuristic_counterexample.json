@@ -1,0 +1,5 @@
+{
+  "description": "Independent converted-cost optimum is 14; unscaled Manhattan prematurely returns a cost-15 route.",
+  "input": "heuristic_counterexample.txt",
+  "expected": {"found": true, "path_cost": 14}
+}

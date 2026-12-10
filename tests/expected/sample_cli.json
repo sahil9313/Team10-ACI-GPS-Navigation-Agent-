@@ -1,0 +1,6 @@
+{
+  "description": "Strict PDF output contract: five report lines, cost 38, PDF expansion value 9, no diagnostics; elapsed seconds are variable.",
+  "mode": "cli",
+  "input": "sample.txt",
+  "expected": {"returncode": 0, "stderr": "", "stdout_template": "sample_cli.txt"}
+}

@@ -1,0 +1,5 @@
+{
+  "description": "Malformed Python-list syntax must be rejected, never evaluated as executable code.",
+  "input": "malformed_row.txt",
+  "expected": {"error_types": ["ValueError", "SyntaxError"]}
+}

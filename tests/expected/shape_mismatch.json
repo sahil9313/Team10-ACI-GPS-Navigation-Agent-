@@ -1,0 +1,5 @@
+{
+  "description": "Transition and cost matrices must have identical shapes.",
+  "input": "shape_mismatch.txt",
+  "expected": {"error_types": ["ValueError"], "error_contains": "length"}
+}

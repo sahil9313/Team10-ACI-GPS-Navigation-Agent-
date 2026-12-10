@@ -1,0 +1,5 @@
+{
+  "description": "Matching ragged row lengths still do not define a rectangular grid; reject before traversal.",
+  "input": "ragged_matrices.txt",
+  "expected": {"error_types": ["ValueError"]}
+}

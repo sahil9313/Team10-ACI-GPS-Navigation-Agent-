@@ -1,0 +1,5 @@
+{
+  "description": "Reject boolean coordinates; bool is an int subclass but is not a valid row index in the input contract.",
+  "input": "boolean_endpoint.txt",
+  "expected": {"error_types": ["ValueError"]}
+}

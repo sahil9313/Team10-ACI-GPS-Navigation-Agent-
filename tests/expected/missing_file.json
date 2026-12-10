@@ -1,0 +1,5 @@
+{
+  "description": "An intentionally absent input file must raise FileNotFoundError.",
+  "input": "intentionally_missing.txt",
+  "expected": {"error_types": ["FileNotFoundError"]}
+}

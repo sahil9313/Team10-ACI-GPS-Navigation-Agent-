@@ -1,0 +1,5 @@
+{
+  "description": "The standalone loader should accept literal PDF matrix headings; this is a loader-contract check, not an A* core check.",
+  "input": "pdf_headings.txt",
+  "expected": {"found": true, "path_cost": 8, "points": 12}
+}

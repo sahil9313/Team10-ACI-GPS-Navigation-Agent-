@@ -1,0 +1,5 @@
+{
+  "description": "Reject a goal cell on a blockade.",
+  "input": "blocked_goal.txt",
+  "expected": {"error_types": ["ValueError"], "error_contains": "blockade"}
+}

@@ -1,0 +1,22 @@
+{
+  "case": "shape_mismatch",
+  "description": "Transition and cost matrices must have identical shapes.",
+  "implementation": "Part2_AStar\\ps10_part2_astar.py",
+  "implementation_sha256": "4e8194b973a9ee4e5468e460a5de2071b117dbb0eb1edf1b716e3a4062a822d7",
+  "input": "shape_mismatch.txt",
+  "expected": {
+    "error_types": [
+      "ValueError"
+    ],
+    "error_contains": "length"
+  },
+  "observed": {
+    "expansion_trace": [],
+    "error": {
+      "type": "ValueError",
+      "message": "cost matrix row 0 has length 1, grid row has length 2"
+    },
+    "stdout": ""
+  },
+  "status": "PASS"
+}

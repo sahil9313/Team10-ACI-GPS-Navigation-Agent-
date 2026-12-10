@@ -1,0 +1,102 @@
+{
+  "case": "corridor",
+  "description": "Unique 1x4 path: converted cost 5 + 3 + 8 + 0 = 16; raw points 9.",
+  "implementation": "Part2_AStar\\ps10_part2_astar.py",
+  "implementation_sha256": "4e8194b973a9ee4e5468e460a5de2071b117dbb0eb1edf1b716e3a4062a822d7",
+  "input": "corridor.txt",
+  "expected": {
+    "found": true,
+    "path": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        3
+      ]
+    ],
+    "path_cost": 16,
+    "points": 9,
+    "nodes_expanded": 3
+  },
+  "observed": {
+    "expansion_trace": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ]
+    ],
+    "result": {
+      "found": true,
+      "path": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ]
+      ],
+      "path_cost": 16,
+      "points": 9,
+      "nodes_expanded": 3,
+      "open_size_at_goal": 0,
+      "max_open_size": 1,
+      "elapsed_seconds": 2.2899999748915434e-05
+    },
+    "inputs_unchanged": true,
+    "oracle_cost": 16,
+    "start": [
+      0,
+      0
+    ],
+    "goal": [
+      0,
+      3
+    ],
+    "grid": [
+      [
+        1,
+        1,
+        1,
+        1
+      ]
+    ],
+    "costs": [
+      [
+        5,
+        2,
+        -3,
+        5
+      ]
+    ],
+    "stdout": ""
+  },
+  "status": "PASS"
+}

@@ -1,0 +1,5 @@
+{
+  "description": "Reject negative coordinates rather than using Python's negative indexing.",
+  "input": "out_of_bounds.txt",
+  "expected": {"error_types": ["ValueError"], "error_contains": "outside"}
+}

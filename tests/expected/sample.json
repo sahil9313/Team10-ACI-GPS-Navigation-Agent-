@@ -1,0 +1,13 @@
+{
+  "description": "Original Part 2 API baseline: exact PDF path/cost; its measured expansion count is 33, not the PDF's 9.",
+  "input": "sample.txt",
+  "expected": {
+    "found": true,
+    "path": [[0,0],[0,1],[0,2],[0,3],[1,3],[2,3],[2,4],[2,5],[3,5],[4,5],[5,5],[5,6],[6,6],[6,7],[7,7]],
+    "path_cost": 38,
+    "points": 42,
+    "nodes_expanded": 33,
+    "open_size_at_goal": 7,
+    "max_open_size": 10
+  }
+}

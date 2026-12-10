@@ -1,0 +1,5 @@
+{
+  "description": "Reject float points; the assignment's matrices contain integer scores.",
+  "input": "noninteger_cost.txt",
+  "expected": {"error_types": ["ValueError"]}
+}

@@ -1,0 +1,22 @@
+{
+  "case": "malformed_row",
+  "description": "Malformed Python-list syntax must be rejected, never evaluated as executable code.",
+  "implementation": "Part2_AStar\\ps10_part2_astar.py",
+  "implementation_sha256": "4e8194b973a9ee4e5468e460a5de2071b117dbb0eb1edf1b716e3a4062a822d7",
+  "input": "malformed_row.txt",
+  "expected": {
+    "error_types": [
+      "ValueError",
+      "SyntaxError"
+    ]
+  },
+  "observed": {
+    "expansion_trace": [],
+    "error": {
+      "type": "SyntaxError",
+      "message": "'[' was never closed (<unknown>, line 1)"
+    },
+    "stdout": ""
+  },
+  "status": "PASS"
+}

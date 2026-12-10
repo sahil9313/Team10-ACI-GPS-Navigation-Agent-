@@ -1,0 +1,22 @@
+{
+  "case": "missing_cost_matrix",
+  "description": "Reject files with no cost matrix or boundary marker.",
+  "implementation": "Part2_AStar\\ps10_part2_astar.py",
+  "implementation_sha256": "4e8194b973a9ee4e5468e460a5de2071b117dbb0eb1edf1b716e3a4062a822d7",
+  "input": "missing_cost_matrix.txt",
+  "expected": {
+    "error_types": [
+      "ValueError"
+    ],
+    "error_contains": "both"
+  },
+  "observed": {
+    "expansion_trace": [],
+    "error": {
+      "type": "ValueError",
+      "message": "sample input must contain both a transition matrix and a cost matrix"
+    },
+    "stdout": ""
+  },
+  "status": "PASS"
+}

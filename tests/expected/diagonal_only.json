@@ -1,0 +1,5 @@
+{
+  "description": "Diagonal contact is not connectivity; only the start is expanded.",
+  "input": "diagonal_only.txt",
+  "expected": {"found": false, "path": null, "path_cost": null, "points": null, "nodes_expanded": 1}
+}

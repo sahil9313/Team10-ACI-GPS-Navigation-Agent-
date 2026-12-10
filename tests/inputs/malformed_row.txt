@@ -1,0 +1,5 @@
+[1, broken
+# Cost matrix:
+[5, 2]
+start: (0, 0)
+goal: (0, 1)

@@ -1,0 +1,22 @@
+{
+  "case": "blocked_start",
+  "description": "Reject a start cell on a blockade.",
+  "implementation": "Part2_AStar\\ps10_part2_astar.py",
+  "implementation_sha256": "4e8194b973a9ee4e5468e460a5de2071b117dbb0eb1edf1b716e3a4062a822d7",
+  "input": "blocked_start.txt",
+  "expected": {
+    "error_types": [
+      "ValueError"
+    ],
+    "error_contains": "blockade"
+  },
+  "observed": {
+    "expansion_trace": [],
+    "error": {
+      "type": "ValueError",
+      "message": "start (0, 0) lies on a blockade cell (transition value 0) - the agent cannot start from or reach a blockade"
+    },
+    "stdout": ""
+  },
+  "status": "PASS"
+}

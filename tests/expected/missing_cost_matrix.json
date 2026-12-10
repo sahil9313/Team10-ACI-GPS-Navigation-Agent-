@@ -1,0 +1,5 @@
+{
+  "description": "Reject files with no cost matrix or boundary marker.",
+  "input": "missing_cost_matrix.txt",
+  "expected": {"error_types": ["ValueError"], "error_contains": "both"}
+}

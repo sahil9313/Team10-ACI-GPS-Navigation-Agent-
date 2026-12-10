@@ -1,0 +1,122 @@
+{
+  "case": "safe_detour",
+  "description": "The four-move safe detour costs 5, beating the two-move route costing 15.",
+  "implementation": "Part2_AStar\\ps10_part2_astar.py",
+  "implementation_sha256": "4e8194b973a9ee4e5468e460a5de2071b117dbb0eb1edf1b716e3a4062a822d7",
+  "input": "safe_detour.txt",
+  "expected": {
+    "found": true,
+    "path": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        0,
+        2
+      ]
+    ],
+    "path_cost": 5,
+    "points": 15,
+    "nodes_expanded": 4
+  },
+  "observed": {
+    "expansion_trace": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        2
+      ]
+    ],
+    "result": {
+      "found": true,
+      "path": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          2
+        ]
+      ],
+      "path_cost": 5,
+      "points": 15,
+      "nodes_expanded": 4,
+      "open_size_at_goal": 1,
+      "max_open_size": 2,
+      "elapsed_seconds": 2.7400004910305142e-05
+    },
+    "inputs_unchanged": true,
+    "oracle_cost": 5,
+    "start": [
+      0,
+      0
+    ],
+    "goal": [
+      0,
+      2
+    ],
+    "grid": [
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        1
+      ]
+    ],
+    "costs": [
+      [
+        0,
+        -5,
+        0
+      ],
+      [
+        5,
+        5,
+        5
+      ]
+    ],
+    "stdout": ""
+  },
+  "status": "PASS"
+}

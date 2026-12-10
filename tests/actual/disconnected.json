@@ -1,0 +1,87 @@
+{
+  "case": "disconnected",
+  "description": "A blocked column separates valid endpoints; exhaust exactly three reachable cells.",
+  "implementation": "Part2_AStar\\ps10_part2_astar.py",
+  "implementation_sha256": "4e8194b973a9ee4e5468e460a5de2071b117dbb0eb1edf1b716e3a4062a822d7",
+  "input": "disconnected.txt",
+  "expected": {
+    "found": false,
+    "path": null,
+    "path_cost": null,
+    "points": null,
+    "nodes_expanded": 3,
+    "open_size_at_goal": 0
+  },
+  "observed": {
+    "expansion_trace": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        2,
+        0
+      ]
+    ],
+    "result": {
+      "found": false,
+      "path": null,
+      "path_cost": null,
+      "points": null,
+      "nodes_expanded": 3,
+      "open_size_at_goal": 0,
+      "max_open_size": 1,
+      "elapsed_seconds": 1.4200006262399256e-05
+    },
+    "inputs_unchanged": true,
+    "oracle_cost": null,
+    "start": [
+      0,
+      0
+    ],
+    "goal": [
+      0,
+      2
+    ],
+    "grid": [
+      [
+        1,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        1
+      ]
+    ],
+    "costs": [
+      [
+        5,
+        0,
+        5
+      ],
+      [
+        2,
+        0,
+        2
+      ],
+      [
+        -3,
+        0,
+        5
+      ]
+    ],
+    "stdout": ""
+  },
+  "status": "PASS"
+}

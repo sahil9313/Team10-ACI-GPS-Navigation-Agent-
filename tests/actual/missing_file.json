@@ -1,0 +1,21 @@
+{
+  "case": "missing_file",
+  "description": "An intentionally absent input file must raise FileNotFoundError.",
+  "implementation": "Part2_AStar\\ps10_part2_astar.py",
+  "implementation_sha256": "4e8194b973a9ee4e5468e460a5de2071b117dbb0eb1edf1b716e3a4062a822d7",
+  "input": "intentionally_missing.txt",
+  "expected": {
+    "error_types": [
+      "FileNotFoundError"
+    ]
+  },
+  "observed": {
+    "expansion_trace": [],
+    "error": {
+      "type": "FileNotFoundError",
+      "message": "[Errno 2] No such file or directory: 'D:\\\\BITS_WILP\\\\Sem 2\\\\ACI\\\\Asg - 1\\\\Team10-ACI-GPS-Navigation-Agent-\\\\tests\\\\inputs\\\\intentionally_missing.txt'"
+    },
+    "stdout": ""
+  },
+  "status": "PASS"
+}

@@ -1,0 +1,5 @@
+{
+  "description": "Reject a transition value of 2 even if a route exists around it.",
+  "input": "nonbinary_transition.txt",
+  "expected": {"error_types": ["ValueError"]}
+}

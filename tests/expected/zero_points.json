@@ -1,0 +1,5 @@
+{
+  "description": "Zero-cost edges and cycles must terminate with a valid zero-cost path.",
+  "input": "zero_points.txt",
+  "expected": {"found": true, "path_cost": 0, "points": 0}
+}

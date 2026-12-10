@@ -1,0 +1,5 @@
+[1]
+# Cost matrix:
+[-5]
+start: (0, 0)
+goal: (0, 0)

@@ -1,0 +1,43 @@
+{
+  "case": "boolean_endpoint",
+  "description": "Reject boolean coordinates; bool is an int subclass but is not a valid row index in the input contract.",
+  "implementation": "Part2_AStar\\ps10_part2_astar.py",
+  "implementation_sha256": "4e8194b973a9ee4e5468e460a5de2071b117dbb0eb1edf1b716e3a4062a822d7",
+  "input": "boolean_endpoint.txt",
+  "expected": {
+    "error_types": [
+      "ValueError"
+    ]
+  },
+  "observed": {
+    "expansion_trace": [
+      [
+        true,
+        0
+      ]
+    ],
+    "result": {
+      "found": true,
+      "path": [
+        [
+          true,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "path_cost": 2,
+      "points": 7,
+      "nodes_expanded": 1,
+      "open_size_at_goal": 1,
+      "max_open_size": 2,
+      "elapsed_seconds": 2.02999945031479e-05
+    },
+    "inputs_unchanged": true,
+    "stdout": ""
+  },
+  "status": "FAIL",
+  "mismatch": "'error' not found in {'expansion_trace': [[True, 0]], 'result': {'found': True, 'path': [[True, 0], [1, 1]], 'path_cost': 2, 'points': 7, 'nodes_expanded': 1, 'open_size_at_goal': 1, 'max_open_size': 2, 'elapsed_seconds': 2.02999945031479e-05}, 'inputs_unchanged': True, 'stdout': ''} : Expected ['ValueError']; input was accepted: {'found': True, 'path': [[True, 0], [1, 1]], 'path_cost': 2, 'points': 7, 'nodes_expanded': 1, 'open_size_at_goal': 1, 'max_open_size': 2, 'elapsed_seconds': 2.02999945031479e-05}"
+}

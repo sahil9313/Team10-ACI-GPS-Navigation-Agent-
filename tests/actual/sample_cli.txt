@@ -1,0 +1,8 @@
+Path found with A* algorithm: [(0, 0), (0, 1), (0, 2), (0, 3), (1, 3), (2, 3), (2, 4), (2, 5), (3, 5), (4, 5), (5, 5), (5, 6), (6, 6), (6, 7), (7, 7)]
+Path cost: 38
+Space complexity of A* algorithm: 33
+Time complexity of A* algorithm: 0.00013049998960923404
+--- diagnostics (Part 2 only) ---
+Raw points total along the path: 42
+Open list size when the goal was popped: 7
+Maximum open list size: 10
